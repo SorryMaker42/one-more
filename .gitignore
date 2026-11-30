@@ -34,5 +34,8 @@ sysinfo.txt
 *.unitypackage
 *.app
 
+# WorkBuddy workspace data
+.workbuddy/
+
 # Plastic SCM
 *.ignore
